@@ -51,3 +51,14 @@ Summarises important inventory and sales indicators using KPI cards and charts.
 ## Project Purpose
 
 This is a self-directed practice project created to strengthen my practical Excel and data analysis skills while applying them to a realistic supermarket inventory scenario.
+
+## Project Screenshots
+
+### FreshMart Dashboard
+![FreshMart Dashboard](FreshMart%20Dashboard-.png)
+
+### Sales Analysis
+![Sales Analysis](Sales%20Analysis.png)
+
+### Stock Analysis
+![Stock Analysis](Stock%20Analysis.png)
