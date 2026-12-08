@@ -62,3 +62,7 @@ This is a self-directed practice project created to strengthen my practical Exce
 
 ### Stock Analysis
 ![Stock Analysis](Stock%20Analysis.png)
+
+## Project Workbook
+
+[Download the FreshMart Excel workbook](FRESHMARTSUPERMARKET.xlsx)
